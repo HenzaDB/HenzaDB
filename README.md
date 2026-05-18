@@ -1,16 +1,19 @@
-## Hi there 👋
+# Henry Chen | Aspiring Data & Business Analyst
+Transitioning into data and business analytics.
+Self-learning SQL, Python, and PowerBI through hands-on projects.
 
-<!--
-**HenzaDB/HenzaDB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Projects
+=====================================================
+|   Project    |        Tools         | Description |
+| ------------ | -------------------- | ----------- |
+| DA Portfolio | SQL, Python, PowerBI | Coming Soon |
 
-Here are some ideas to get you started:
+## Tech Stack
+- Data: SQL, Python (pandas, matplotlib)
+- Visualisation: PowerBI, Excel
+- Version control: Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Data cleaning and EDA in Python
+- Business analysis frameworks
+- Dashboard design in PowerBI
