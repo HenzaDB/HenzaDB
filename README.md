@@ -1,19 +1,19 @@
-# Henry Chen | Aspiring Data & Business Analyst
-Transitioning into data and business analytics.
-Self-learning SQL, Python, and PowerBI through hands-on projects.
+# Henry Chen | Data & Business Analyst
+
+Transitioning from optometry into data and business analytics.
+Building hands-on experience through end-to-end projects in SQL, Python, and visualisation.
 
 ## Projects
-=====================================================
-|   Project    |        Tools         | Description |
-| ------------ | -------------------- | ----------- |
-| DA Portfolio | SQL, Python, PowerBI | Coming Soon |
+
+| Project | Tools | Description |
+| ------- | ----- | ----------- |
+| [Optometry Analytics](https://github.com/HenzaDB/optometry_analytics) | PostgreSQL, Python | End-to-end patient data pipeline — relational schema design, synthetic data generation, and SQL views for clinical reporting |
 
 ## Tech Stack
-- Data: SQL, Python (pandas, matplotlib)
-- Visualisation: PowerBI, Excel
-- Version control: Git, GitHub
+- **Data:** SQL (PostgreSQL), Python
+- **Version Control:** Git, GitHub
 
 ## Currently Learning
-- Data cleaning and EDA in Python
-- Business analysis frameworks
+- Exploratory data analysis and visualisation with pandas and matplotlib
 - Dashboard design in PowerBI
+- Business analysis frameworks
