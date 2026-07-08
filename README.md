@@ -18,14 +18,6 @@ Analysis of appointment and patient flow data — conducted in a real clinical s
 
 ---
 
-### Orinda Longitudinal Study of Myopia — Exploratory Data Analysis
-**Question:** Which clinical measurement is the stronger predictor of myopia progression — axial length or vitreous chamber depth?
-
-Conducted EDA on a longitudinal clinical dataset using Python and pandas, built a correlation matrix and Tableau dashboards to visualise relationships across measurement variables. Concluded that vitreous chamber depth is the stronger indicator — a finding adopted into clinical practice.
-
-`Python / pandas` `Tableau` `EDA`
-
----
 
 ## Tech Stack
 `SQL (PostgreSQL)` `Python (pandas, Faker)` `Tableau` `Excel` `Git / GitHub`
